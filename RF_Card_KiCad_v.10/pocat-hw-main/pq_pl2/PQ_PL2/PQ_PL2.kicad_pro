@@ -272,7 +272,41 @@
   },
   "boards": [],
   "component_class_settings": {
-    "assignments": [],
+    "assignments": [
+      {
+        "component_class": "RF_Parts",
+        "conditions": {
+          "REFERENCE": {
+            "primary": "IC1"
+          },
+          "REFERENCE-1": {
+            "primary": "U17"
+          },
+          "REFERENCE-2": {
+            "primary": "U15"
+          },
+          "REFERENCE-3": {
+            "primary": "U25"
+          },
+          "REFERENCE-4": {
+            "primary": "J8"
+          },
+          "REFERENCE-5": {
+            "primary": "J22"
+          },
+          "REFERENCE-6": {
+            "primary": "R22"
+          },
+          "REFERENCE-7": {
+            "primary": "C4"
+          },
+          "REFERENCE-8": {
+            "primary": "C12"
+          }
+        },
+        "conditions_operator": "ANY"
+      }
+    ],
     "meta": {
       "version": 0
     },

@@ -8705,6 +8705,16 @@
 	)
 	(wire
 		(pts
+			(xy 67.31 199.39) (xy 72.39 199.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "02dee8e3-1e58-42cb-98f6-e81d702d5557")
+	)
+	(wire
+		(pts
 			(xy 270.51 120.65) (xy 273.05 120.65)
 		)
 		(stroke
@@ -9475,16 +9485,6 @@
 	)
 	(wire
 		(pts
-			(xy 62.23 199.39) (xy 67.31 199.39)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "33100a37-eba2-4b85-941e-18354f43b098")
-	)
-	(wire
-		(pts
 			(xy 204.47 59.69) (xy 204.47 64.77)
 		)
 		(stroke
@@ -9515,7 +9515,7 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 199.39) (xy 128.27 203.2)
+			(xy 133.35 199.39) (xy 133.35 203.2)
 		)
 		(stroke
 			(width 0)
@@ -9675,6 +9675,16 @@
 	)
 	(wire
 		(pts
+			(xy 54.61 199.39) (xy 59.69 199.39)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "3e72558c-a573-4e79-a893-d87837a0f32b")
+	)
+	(wire
+		(pts
 			(xy 224.79 311.15) (xy 224.79 312.42)
 		)
 		(stroke
@@ -9715,7 +9725,7 @@
 	)
 	(wire
 		(pts
-			(xy 67.31 196.85) (xy 64.77 196.85)
+			(xy 72.39 196.85) (xy 69.85 196.85)
 		)
 		(stroke
 			(width 0)
@@ -9965,7 +9975,7 @@
 	)
 	(wire
 		(pts
-			(xy 64.77 196.85) (xy 64.77 203.2)
+			(xy 69.85 196.85) (xy 69.85 203.2)
 		)
 		(stroke
 			(width 0)
@@ -10755,7 +10765,7 @@
 	)
 	(wire
 		(pts
-			(xy 128.27 196.85) (xy 144.78 196.85)
+			(xy 133.35 196.85) (xy 144.78 196.85)
 		)
 		(stroke
 			(width 0)
@@ -13489,7 +13499,7 @@
 	)
 	(global_label "RF_INTERMEDIATE"
 		(shape input)
-		(at 62.23 199.39 180)
+		(at 54.61 199.39 180)
 		(fields_autoplaced yes)
 		(effects
 			(font
@@ -13499,7 +13509,7 @@
 		)
 		(uuid "c70af73a-0052-450c-b34d-2e842e0565dd")
 		(property "Intersheetrefs" "${INTERSHEET_REFS}"
-			(at 42.9163 199.39 0)
+			(at 35.2963 199.39 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18792,7 +18802,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 128.27 203.2 0)
+		(at 133.35 203.2 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -18803,7 +18813,7 @@
 		(fields_autoplaced yes)
 		(uuid "4e95c7a6-054c-40ba-a2e4-80bee242556e")
 		(property "Reference" "#PWR020"
-			(at 128.27 209.55 0)
+			(at 133.35 209.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18814,7 +18824,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 128.27 208.28 0)
+			(at 133.35 208.28 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -18824,7 +18834,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 128.27 203.2 0)
+			(at 133.35 203.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18835,7 +18845,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 128.27 203.2 0)
+			(at 133.35 203.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18846,7 +18856,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 128.27 203.2 0)
+			(at 133.35 203.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19121,7 +19131,7 @@
 	)
 	(symbol
 		(lib_id "power:GND")
-		(at 64.77 203.2 0)
+		(at 69.85 203.2 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -19132,7 +19142,7 @@
 		(fields_autoplaced yes)
 		(uuid "53248f93-03a5-4959-befa-1ad021997c09")
 		(property "Reference" "#PWR025"
-			(at 64.77 209.55 0)
+			(at 69.85 209.55 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19143,7 +19153,7 @@
 			)
 		)
 		(property "Value" "GND"
-			(at 64.77 208.28 0)
+			(at 69.85 208.28 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -19153,7 +19163,7 @@
 			)
 		)
 		(property "Footprint" ""
-			(at 64.77 203.2 0)
+			(at 69.85 203.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19164,7 +19174,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 64.77 203.2 0)
+			(at 69.85 203.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -19175,7 +19185,7 @@
 			)
 		)
 		(property "Description" "Power symbol creates a global label with name \"GND\" , ground"
-			(at 64.77 203.2 0)
+			(at 69.85 203.2 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28521,7 +28531,7 @@
 	)
 	(symbol
 		(lib_id "VIP_Symbol_Library_RF_Card_PCB:PSA4-5043+")
-		(at 128.27 196.85 0)
+		(at 133.35 196.85 0)
 		(mirror y)
 		(unit 1)
 		(body_style 1)
@@ -28533,7 +28543,7 @@
 		(fields_autoplaced yes)
 		(uuid "fd6366ce-2534-4a86-b413-7d5d5939f513")
 		(property "Reference" "U8"
-			(at 97.79 186.69 0)
+			(at 102.87 186.69 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28543,7 +28553,7 @@
 			)
 		)
 		(property "Value" "PSA4-5043+"
-			(at 97.79 189.23 0)
+			(at 102.87 189.23 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -28553,7 +28563,7 @@
 			)
 		)
 		(property "Footprint" "VIP_Footprint_Library_RF_Card_PCB:ul_PSA4-5043-"
-			(at 128.27 196.85 0)
+			(at 133.35 196.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28565,7 +28575,7 @@
 			)
 		)
 		(property "Datasheet" "PSA4-5043+"
-			(at 128.27 196.85 0)
+			(at 133.35 196.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28577,7 +28587,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 128.27 196.85 0)
+			(at 133.35 196.85 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28603,6 +28613,87 @@
 			(project "PQ_PL2"
 				(path "/0102ea52-fa36-4e75-937f-4e6cabe2fa6a"
 					(reference "U8")
+					(unit 1)
+				)
+			)
+		)
+	)
+	(symbol
+		(lib_id "Device:C")
+		(at 63.5 199.39 90)
+		(unit 1)
+		(body_style 1)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(in_pos_files yes)
+		(dnp no)
+		(uuid "fda669a5-2edc-483c-84c8-fc9da7cbb07c")
+		(property "Reference" "C26"
+			(at 64.008 196.342 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Value" "1nF"
+			(at 66.548 196.342 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(justify left)
+			)
+		)
+		(property "Footprint" "VIP_Footprint_Library_RF_Card_PCB:Resistors_Capacitors_Inductors_0603"
+			(at 67.31 198.4248 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Datasheet" "~"
+			(at 63.5 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "Description" "Unpolarized capacitor"
+			(at 63.5 199.39 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(pin "1"
+			(uuid "34f5d493-e2b3-496e-9ac3-1d253f749dda")
+		)
+		(pin "2"
+			(uuid "924416b0-ca07-40e0-a375-50cf36151b83")
+		)
+		(instances
+			(project "PQ_PL2"
+				(path "/0102ea52-fa36-4e75-937f-4e6cabe2fa6a"
+					(reference "C26")
 					(unit 1)
 				)
 			)

@@ -2,7 +2,7 @@
 
 (rule "RF_Parts_Pin_Entry"
   (constraint clearance (min 0.152mm))
-  (condition "A.ComponentClass == 'RF_Parts'")
+  (condition "A.ComponentClass == 'RF_Parts' || B.ComponentClass == 'RF_Parts'")
 )
 
 (rule "U17_Pins_12_13_14"

@@ -103,7 +103,6 @@
 			(dielectric_constraints no)
 		)
 		(pad_to_mask_clearance 0)
-		(solder_mask_min_width 0.1)
 		(allow_soldermask_bridges_in_footprints no)
 		(tenting
 			(front yes)
@@ -15959,6 +15958,18 @@
 		(uuid "e7b33e26-6487-4ad2-9e54-f946eaa1f26a")
 		(at 106.19 67.38 -90)
 		(tags "TSS-23ULN+ ")
+		(property "Reference" "X1"
+			(at 1.85 -6.48 0)
+			(unlocked yes)
+			(layer "F.SilkS")
+			(uuid "4fe74e76-bb99-4e6b-962f-e5a866fb412d")
+			(effects
+				(font
+					(size 0.45 0.45)
+					(thickness 0.08)
+				)
+			)
+		)
 		(property "Value" "B3715"
 			(at -1.68 -2.353099 270)
 			(unlocked yes)
@@ -15993,18 +16004,6 @@
 				(font
 					(size 1.27 1.27)
 					(thickness 0.15)
-				)
-			)
-		)
-		(property "Reference" "X1"
-			(at 1.85 -6.48 0)
-			(unlocked yes)
-			(layer "F.SilkS")
-			(uuid "4fe74e76-bb99-4e6b-962f-e5a866fb412d")
-			(effects
-				(font
-					(size 0.45 0.45)
-					(thickness 0.08)
 				)
 			)
 		)
@@ -23972,7 +23971,7 @@
 		(pad "8" smd rect
 			(at 3 12.25 270)
 			(size 1.2 2.2)
-			(layers "B.Cu" "B.Paste")
+			(layers "B.Cu" "B.Mask" "B.Paste")
 			(net "CAL_NOISE_DIODE")
 			(pinfunction "ANALOG_8")
 			(pintype "input")

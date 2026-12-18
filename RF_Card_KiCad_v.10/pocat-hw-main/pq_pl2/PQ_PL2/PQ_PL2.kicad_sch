@@ -14356,7 +14356,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "FC0402E50R0BST1"
+		(property "Value" "FC0603E50R0BST1"
 			(at 283.464 62.738 0)
 			(hide yes)
 			(show_name no)
@@ -15609,7 +15609,7 @@
 				)
 			)
 		)
-		(property "Value" "ADC-20-4_"
+		(property "Value" "ADC-20-4+"
 			(at 274.32 41.91 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -18209,7 +18209,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "FC0402E50R0BST1"
+		(property "Value" "FC0603E50R0BST1"
 			(at 103.124 107.188 0)
 			(hide yes)
 			(show_name no)
@@ -18738,7 +18738,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "FC0402E50R0BST1"
+		(property "Value" "FC0603E50R0BST1"
 			(at 154.94 56.896 0)
 			(hide yes)
 			(show_name no)
@@ -23602,7 +23602,7 @@
 				)
 			)
 		)
-		(property "Value" "DAT-15R5-SP+"
+		(property "Value" "DAT-15R5A-SP+"
 			(at 271.78 168.91 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -23624,7 +23624,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "DAT-15R5-SP+"
+		(property "Datasheet" "DAT-15R5A-SP+"
 			(at 248.92 176.53 0)
 			(hide yes)
 			(show_name no)
@@ -23822,7 +23822,7 @@
 				)
 			)
 		)
-		(property "Value" "B3715"
+		(property "Value" "TB1103A"
 			(at 194.31 187.96 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -28228,7 +28228,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "FC0402E50R0BST1"
+		(property "Value" "FC0603E50R0BST1"
 			(at 237.49 106.172 0)
 			(hide yes)
 			(show_name no)

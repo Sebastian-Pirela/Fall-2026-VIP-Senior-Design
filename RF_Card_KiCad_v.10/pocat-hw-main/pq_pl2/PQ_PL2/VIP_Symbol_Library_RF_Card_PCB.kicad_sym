@@ -1145,6 +1145,17 @@
 				(justify bottom)
 			)
 		)
+		(property "PN" "ADC-20-4+"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(symbol "ADC-20-4__0_0"
 			(polyline
 				(pts
@@ -4291,7 +4302,7 @@
 		)
 		(embedded_fonts no)
 	)
-	(symbol "FC0402E50R0BST1"
+	(symbol "FC0603E50R0BST1"
 		(body_styles demorgan)
 		(pin_names
 			(offset 0.254)
@@ -4311,7 +4322,7 @@
 				)
 			)
 		)
-		(property "Value" "FC0402E50R0BST1"
+		(property "Value" "50"
 			(at 6.35 -3.81 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4349,6 +4360,16 @@
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "FC0603E50R0BST1"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
 			(hide yes)
 			(effects
 				(font
@@ -4356,17 +4377,7 @@
 				)
 			)
 		)
-		(property "ki_locked" ""
-			(at 0 0 0)
-			(show_name no)
-			(do_not_autoplace no)
-			(effects
-				(font
-					(size 1.27 1.27)
-				)
-			)
-		)
-		(property "ki_keywords" "FC0402E50R0BST1"
+		(property "ki_keywords" "FC0603E50R0BST1"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
@@ -4388,7 +4399,7 @@
 				)
 			)
 		)
-		(symbol "FC0402E50R0BST1_1_1"
+		(symbol "FC0603E50R0BST1_1_1"
 			(polyline
 				(pts
 					(xy 2.54 0) (xy 3.175 1.27)
@@ -4510,7 +4521,7 @@
 				)
 			)
 		)
-		(symbol "FC0402E50R0BST1_1_2"
+		(symbol "FC0603E50R0BST1_1_2"
 			(polyline
 				(pts
 					(xy -1.27 8.255) (xy 1.27 9.525)
@@ -6099,6 +6110,17 @@
 				(justify left top)
 			)
 		)
+		(property "PN" "PE42440MLBB-Z"
+			(at 0 0 0)
+			(show_name no)
+			(do_not_autoplace no)
+			(hide yes)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(symbol "PE42440MLBB-Z_1_1"
 			(rectangle
 				(start 5.08 12.7)
@@ -6742,10 +6764,11 @@
 				)
 			)
 		)
-		(property "ki_locked" ""
+		(property "PN" "PSA4-5043+"
 			(at 0 0 0)
 			(show_name no)
 			(do_not_autoplace no)
+			(hide yes)
 			(effects
 				(font
 					(size 1.27 1.27)

@@ -6542,6 +6542,17 @@
 					(justify left top)
 				)
 			)
+			(property "PN" "PE42440MLBB-Z"
+				(at 0 0 0)
+				(show_name no)
+				(do_not_autoplace no)
+				(hide yes)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+				)
+			)
 			(symbol "PE42440MLBB-Z_1_1"
 				(rectangle
 					(start 5.08 12.7)
@@ -6927,10 +6938,11 @@
 					)
 				)
 			)
-			(property "ki_locked" ""
+			(property "PN" "PSA4-5043+"
 				(at 0 0 0)
 				(show_name no)
 				(do_not_autoplace no)
+				(hide yes)
 				(effects
 					(font
 						(size 1.27 1.27)
@@ -14319,6 +14331,17 @@
 				)
 			)
 		)
+		(property "PN" "CL10A106KP8NNNC"
+			(at 461.01 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "884247f3-0da3-4e66-a3a6-7b01b3b16291")
 		)
@@ -14356,7 +14379,7 @@
 				(justify right)
 			)
 		)
-		(property "Value" "FC0603E50R0BST1"
+		(property "Value" "50"
 			(at 283.464 62.738 0)
 			(hide yes)
 			(show_name no)
@@ -14393,6 +14416,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 279.4 77.47 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "FC0603E50R0BST1"
 			(at 279.4 77.47 0)
 			(hide yes)
 			(show_name no)
@@ -14474,6 +14508,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 486.41 260.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "CL10B105KA8NFNC"
 			(at 486.41 260.35 0)
 			(hide yes)
 			(show_name no)
@@ -15736,6 +15781,17 @@
 				(justify bottom)
 			)
 		)
+		(property "PN" "ADC-20-4+"
+			(at 274.32 52.07 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "3"
 			(uuid "9ff7757c-cd2e-4583-9daf-41561885ca92")
 		)
@@ -16641,7 +16697,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "VIP_Footprint_Library_RF_Card_PCB:CON10_1X10_TU_SLW_SAI"
+		(property "Footprint" "CON10_1X10_TU_SLW_SAI"
 			(at 234.95 355.6 0)
 			(hide yes)
 			(show_name no)
@@ -17512,7 +17568,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "VIP_Footprint_Library_RF_Card_PCB:CON10_1X10_TU_SLW_SAI"
+		(property "Footprint" "CON10_1X10_TU_SLW_SAI"
 			(at 195.58 355.6 0)
 			(hide yes)
 			(show_name no)
@@ -17740,6 +17796,17 @@
 				)
 			)
 		)
+		(property "PN" "RC0603FR-07100KL"
+			(at 394.97 302.26 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "fef72fdf-58ef-4ae9-acb6-35436093271d")
 		)
@@ -17869,7 +17936,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "VIP_Footprint_Library_RF_Card_PCB:CON10_1X10_TU_SLW_SAI"
+		(property "Footprint" "CON10_1X10_TU_SLW_SAI"
 			(at 212.09 311.15 0)
 			(hide yes)
 			(show_name no)
@@ -18337,6 +18404,17 @@
 				)
 			)
 		)
+		(property "PN" "CL10B105KA8NFNC"
+			(at 388.62 217.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "27008ff1-7464-415e-ae5b-38ee76ed8c2d")
 		)
@@ -18738,7 +18816,7 @@
 				(justify left)
 			)
 		)
-		(property "Value" "FC0603E50R0BST1"
+		(property "Value" "50"
 			(at 154.94 56.896 0)
 			(hide yes)
 			(show_name no)
@@ -18775,6 +18853,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 158.75 50.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "FC0603E50R0BST1"
 			(at 158.75 50.8 0)
 			(hide yes)
 			(show_name no)
@@ -19594,6 +19683,17 @@
 				)
 			)
 		)
+		(property "PN" "CL10B105KA8NFNC"
+			(at 542.29 260.35 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "1777c1ef-5cb6-4da9-a54b-d0386b72eac3")
 		)
@@ -19882,7 +19982,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "VIP_Footprint_Library_RF_Card_PCB:CON10_1X10_TU_SLW_SAI"
+		(property "Footprint" "CON10_1X10_TU_SLW_SAI"
 			(at 270.51 332.74 0)
 			(hide yes)
 			(show_name no)
@@ -20182,6 +20282,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 452.12 294.64 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "CL10A106KP8NNNC"
 			(at 452.12 294.64 0)
 			(hide yes)
 			(show_name no)
@@ -21272,6 +21383,17 @@
 				)
 			)
 		)
+		(property "PN" "RBP-140+"
+			(at 57.15 55.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "3"
 			(uuid "5d2a76b4-c546-4382-81d7-fd0d27ad98c8")
 		)
@@ -21362,6 +21484,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 87.63 247.65 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "PSA-8A+"
 			(at 87.63 247.65 0)
 			(hide yes)
 			(show_name no)
@@ -23396,6 +23529,17 @@
 				)
 			)
 		)
+		(property "PN" "CONMHF1-SMD-G-T"
+			(at 133.35 332.74 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "3"
 			(uuid "d396346a-600f-4afd-8786-05a158fc6582")
 		)
@@ -23474,6 +23618,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 542.29 304.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "CL10B105KA8NFNC"
 			(at 542.29 304.8 0)
 			(hide yes)
 			(show_name no)
@@ -23647,6 +23802,17 @@
 				)
 			)
 		)
+		(property "PN" "DAT-15R5A-SP+"
+			(at 248.92 176.53 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "12"
 			(uuid "9ddcc748-b1cf-4ad1-9697-6d78afd8d6e0")
 		)
@@ -23785,6 +23951,17 @@
 				)
 			)
 		)
+		(property "PN" "CL10B105KA8NFNC"
+			(at 486.41 219.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "bf638f37-9a69-4ada-a309-1c9a246c3327")
 		)
@@ -23832,7 +24009,7 @@
 				)
 			)
 		)
-		(property "Footprint" "VIP_Footprint_Library_RF_Card_PCB:ul_TB1103A"
+		(property "Footprint" "Filter:Filter_SAW_Epcos_DCC6C_3x3mm"
 			(at 194.31 196.85 0)
 			(hide yes)
 			(show_name no)
@@ -23855,6 +24032,17 @@
 			)
 		)
 		(property "Description" "Bandpass Filter, 869MHz, SAW filter 6-pin"
+			(at 194.31 196.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "TB1103A"
 			(at 194.31 196.85 0)
 			(hide yes)
 			(show_name no)
@@ -24350,6 +24538,17 @@
 				)
 			)
 		)
+		(property "PN" "CONMHF1-SMD-G-T"
+			(at 307.34 334.01 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "3"
 			(uuid "c620ccf0-f49b-4308-b703-1dea3e6ce2fc")
 		)
@@ -24505,6 +24704,17 @@
 		)
 		(property "Description" "Resistor, US symbol"
 			(at 391.16 298.45 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "RC0603FR-0710KL"
+			(at 391.16 298.45 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -24832,6 +25042,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 402.59 309.88 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "GRM1885C1H331JA01D"
 			(at 402.59 309.88 0)
 			(hide yes)
 			(show_name no)
@@ -25317,6 +25538,17 @@
 				)
 			)
 		)
+		(property "PN" "LMK107BBJ226MA-T"
+			(at 400.05 257.81 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ed843d0a-deaf-43f6-bed0-a6dea6b108be")
 		)
@@ -25548,6 +25780,17 @@
 		)
 		(property "Description" "Ferrite bead, small symbol"
 			(at 448.31 250.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "BLM18AG601SN1D"
+			(at 448.31 250.19 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -25879,6 +26122,17 @@
 				)
 			)
 		)
+		(property "PN" "CL10B105KA8NFNC"
+			(at 435.61 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "d221e67a-faca-4a11-98b9-34fed0fda853")
 		)
@@ -25950,6 +26204,17 @@
 		)
 		(property "Description" "Inductor"
 			(at 387.35 246.38 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "LQM18DN100M70L"
+			(at 387.35 246.38 90)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -26117,6 +26382,17 @@
 				)
 			)
 		)
+		(property "PN" "RC0603FR-071RL"
+			(at 400.05 250.19 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "574a3cca-b6aa-46bf-be90-e1cb3cf0db4c")
 		)
@@ -26189,6 +26465,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 542.29 219.71 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "CL10B105KA8NFNC"
 			(at 542.29 219.71 0)
 			(hide yes)
 			(show_name no)
@@ -26435,6 +26722,17 @@
 				)
 			)
 		)
+		(property "PN" "C0603C104K5RACAUTO"
+			(at 443.23 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "ebde93b9-80ae-4c38-841e-b797b25203fe")
 		)
@@ -26593,6 +26891,17 @@
 				)
 			)
 		)
+		(property "PN" "CL10B105KA8NFNC"
+			(at 453.39 217.17 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "1"
 			(uuid "76aa5551-5ca8-4fb3-9dde-8071f46da303")
 		)
@@ -26674,6 +26983,17 @@
 				)
 			)
 		)
+		(property "PN" "CL10B105KA8NFNC"
+			(at 486.41 304.8 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
 		(pin "2"
 			(uuid "44ecdec6-1159-488f-abd3-e2f8791f181c")
 		)
@@ -26721,7 +27041,7 @@
 				)
 			)
 		)
-		(property "Footprint" "VIP_Footprint_Library_RF_Card_PCB:ul_PE42440MLBB-Z"
+		(property "Footprint" "QFN50P300X300X80-17N"
 			(at 198.12 144.45 0)
 			(hide yes)
 			(show_name no)
@@ -26838,6 +27158,17 @@
 					(size 1.27 1.27)
 				)
 				(justify left top)
+			)
+		)
+		(property "PN" "PE42440MLBB-Z"
+			(at 171.45 59.69 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
 			)
 		)
 		(pin "9"
@@ -27488,7 +27819,7 @@
 				)
 			)
 		)
-		(property "Footprint" "VIP_Footprint_Library_RF_Card_PCB:Noise_Source_Breakout"
+		(property "Footprint" "Breakout_Castellated_15x25mm"
 			(at 283.21 127 0)
 			(hide yes)
 			(show_name no)
@@ -27613,6 +27944,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 453.39 254 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "C0603C104K5RACAUTO"
 			(at 453.39 254 0)
 			(hide yes)
 			(show_name no)
@@ -27772,6 +28114,17 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
+			(at 391.16 252.73 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "CL10A106KP8NNNC"
 			(at 391.16 252.73 0)
 			(hide yes)
 			(show_name no)
@@ -27990,7 +28343,7 @@
 				)
 			)
 		)
-		(property "Footprint" "VIP_Footprint_Library_RF_Card_PCB:ul_PSA4-5043-"
+		(property "Footprint" "MMM1362_MNC"
 			(at 138.43 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -28015,6 +28368,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 138.43 106.68 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "PSA4-5043+"
 			(at 138.43 106.68 0)
 			(hide yes)
 			(show_name no)
@@ -28562,7 +28926,7 @@
 				)
 			)
 		)
-		(property "Footprint" "VIP_Footprint_Library_RF_Card_PCB:ul_PSA4-5043-"
+		(property "Footprint" "MMM1362_MNC"
 			(at 133.35 196.85 0)
 			(hide yes)
 			(show_name no)
@@ -28587,6 +28951,17 @@
 			)
 		)
 		(property "Description" ""
+			(at 133.35 196.85 0)
+			(hide yes)
+			(show_name no)
+			(do_not_autoplace no)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+			)
+		)
+		(property "PN" "PSA4-5043+"
 			(at 133.35 196.85 0)
 			(hide yes)
 			(show_name no)

@@ -206,22 +206,16 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 180)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "e8eddfd9-df3a-4b2f-875b-157356f553fa")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property ki_fp_filters "Choke_* *Coil* Inductor_* L_*")
 		(path "/c51a8d0f-bbdf-4fbc-8fe1-5355e1d6dd9b")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -361,13 +355,29 @@
 				)
 			)
 		)
-		(component_classes
-			(class "RF_Parts")
+		(property "PN" "CONMHF1-SMD-G-T"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "b116a2bb-b990-4a6b-adb4-71075ffe2695")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
 		)
 		(property ki_fp_filters "COAX3_CONMHF1-SMD-G-T_TEC")
 		(path "/aedffd2a-91b7-4f66-b931-96afc66fcc12")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "4")
+			)
+		)
 		(clearance 0.152)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -591,7 +601,7 @@
 				)
 			)
 		)
-		(property "Value" "FC0402E50R0BST1"
+		(property "Value" "FC0603E50R0BST1"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "6424616b-3008-4b2d-b2b0-1ef6c30592e7")
@@ -624,22 +634,16 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "3b3cfe39-b87e-47d4-ab40-c3ff791fee3a")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property ki_fp_filters "FC0402_VIS FC0402_VIS-M FC0402_VIS-L")
 		(path "/45bd443e-2c6d-4220-a0d2-242f81741337")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -776,11 +780,12 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+		(property "PN" "BLM18AG601SN1D"
 			(at 0 0 180)
-			(layer "F.SilkS")
+			(unlocked yes)
+			(layer "F.Fab")
 			(hide yes)
-			(uuid "3528b6b7-e275-482e-b6de-2920c7ebc132")
+			(uuid "97a4a292-87ae-485e-879d-1005fe2637e4")
 			(effects
 				(font
 					(size 1 1)
@@ -792,6 +797,12 @@
 		(path "/c44d3fa3-ed3d-447f-959c-8222005f2af1")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1030,6 +1041,12 @@
 		(path "/635f6b3f-4955-4299-aec5-5561cabdd3e5")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "4" "5" "6" "7" "8" "9" "10")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1480,22 +1497,16 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 90)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "739bc0e2-640e-4faf-9a20-93b342370518")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property ki_fp_filters "Choke_* *Coil* Inductor_* L_*")
 		(path "/0cc81c1a-aea7-4a96-99fd-bb7a253afe17")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1638,22 +1649,16 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "210d7195-398c-47b9-b239-03b63fee0e9d")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property ki_fp_filters "C_*")
 		(path "/480cd79d-ff05-4600-9407-d8d71cf1337b")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1790,22 +1795,16 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 270)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "d9a2e0dd-fc5d-4cec-8501-afef9b50e447")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property ki_fp_filters "C_*")
 		(path "/fda669a5-2edc-483c-84c8-fc9da7cbb07c")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -1942,22 +1941,16 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 180)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "93fa2ec9-f8ce-4d08-9865-a0759138bdb1")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property ki_fp_filters "C_*")
 		(path "/be498fa4-a65f-424b-a104-e3fce75e492c")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2094,11 +2087,12 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+		(property "PN" "C0603C104K5RACAUTO"
 			(at 0 0 0)
-			(layer "F.SilkS")
+			(unlocked yes)
+			(layer "F.Fab")
 			(hide yes)
-			(uuid "c249d9e6-7c54-42dc-a971-a561ddb7348a")
+			(uuid "ba6b48ac-a262-4a3b-970a-b30c33a4ef4d")
 			(effects
 				(font
 					(size 1 1)
@@ -2110,6 +2104,12 @@
 		(path "/ecb37e83-ae2f-41f3-8de6-95d66623de3d")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2246,22 +2246,16 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 180)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "2e532fe9-5225-4110-a7e6-e64395ef9fe4")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property ki_fp_filters "R_*")
 		(path "/e79fde44-83c1-415e-afef-35f74c59f2c1")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2402,22 +2396,16 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 180)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "6bf604d7-fb4b-44d0-b342-f474f04fa964")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property ki_fp_filters "R_*")
 		(path "/569b3c28-bfa4-4bae-ae12-31689f1dbf1a")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2555,10 +2543,29 @@
 				)
 			)
 		)
+		(property "PN" "CONMHF1-SMD-G-T"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "af3e9421-3f08-4102-992a-26928a9919ee")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "COAX3_CONMHF1-SMD-G-T_TEC")
 		(path "/97658120-59db-413f-b8a1-f6716f33dc41")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "4")
+			)
+		)
 		(clearance 0.152)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -2819,22 +2826,16 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "66271a2b-62de-4171-839b-a1d449479f33")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property ki_fp_filters "C_*")
 		(path "/27e77c22-aa6c-4b5d-b656-cb974cb96b0e")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -2975,22 +2976,16 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "8a1a0b26-0e46-4a59-a294-2d8b3de17182")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property ki_fp_filters "R_*")
 		(path "/5690b018-b15c-4021-a9a0-bb7a91c6fc40")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3131,22 +3126,16 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "5112ecae-83cf-41e7-a1ab-8aac624037cf")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property ki_fp_filters "R_*")
 		(path "/5e5a8cad-9a3b-4427-99e8-a8406038c148")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3292,6 +3281,12 @@
 		(path "/6eaeabcc-61b5-47e5-8836-aed59ceb871d")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_arc
@@ -3425,22 +3420,16 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 180)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "f04679c3-8239-443d-a0ea-ae0057e5d06b")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property ki_fp_filters "R_*")
 		(path "/7a787b02-b35d-43c4-87ec-7078fe9b1cec")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3581,22 +3570,16 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "5205d807-50f3-49ba-8dee-7851c7126b0d")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property ki_fp_filters "Choke_* *Coil* Inductor_* L_*")
 		(path "/7ccaf441-1897-4b26-a983-51effe07efff")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3735,22 +3718,16 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 90)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "ce7de344-0fd1-4013-b91b-800de9827dc6")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property ki_fp_filters "R_*")
 		(path "/35043596-d013-4fbc-b549-e080d23d1c61")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -3888,11 +3865,30 @@
 				)
 			)
 		)
+		(property "PN" "PSA4-5043+"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "d84820b0-8830-4ef4-beb0-1832ecbc7a6a")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "MMM1362_MNC MMM1362_MNC-M MMM1362_MNC-L")
 		(path "/f2d9e9c0-48a3-4197-bf92-c48b318c8553")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
-		(attr smd)
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "4" "3")
+			)
+		)
+		(attr smd dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start 1.1303 -0.191458)
@@ -4488,14 +4484,32 @@
 				)
 			)
 		)
-		(component_classes
-			(class "RF_Parts")
+		(property "PN" "PE42440MLBB-Z"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "9498d772-ca20-440c-a495-dfdb3da5cbf4")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
 		)
 		(path "/e2011ea6-f93e-4211-9bbf-04137d767754")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "4" "17" "5" "16" "6" "15" "7" "14" "8" "13" "12" "11"
+					"10" "9"
+				)
+			)
+		)
 		(clearance 0.152)
-		(attr smd)
+		(attr smd dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center -1.85 -1.5)
@@ -4825,22 +4839,16 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 180)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "501c4b09-5270-438b-9eca-f59fc4cf77c8")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property ki_fp_filters "C_*")
 		(path "/e329f059-81a1-4017-8848-8a377cd34c0a")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -4977,22 +4985,16 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 180)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "bc95373f-e8cf-4d86-9e56-d681122bfba6")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property ki_fp_filters "C_*")
 		(path "/c53fec33-413c-425e-870a-ff9f18cb6e44")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5096,7 +5098,7 @@
 				)
 			)
 		)
-		(property "Value" "FC0402E50R0BST1"
+		(property "Value" "50"
 			(at 0 1.43 0)
 			(layer "F.Fab")
 			(uuid "06cb1f9e-69fb-4d66-8dc5-cf7d78112101")
@@ -5129,11 +5131,12 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+		(property "PN" "FC0603E50R0BST1"
 			(at 0 0 180)
-			(layer "F.SilkS")
+			(unlocked yes)
+			(layer "F.Fab")
 			(hide yes)
-			(uuid "a07d0c1c-5509-415f-9f75-3ed87b6ba5b9")
+			(uuid "0a0b2dc9-7827-4e98-a24a-fe2478e5fe89")
 			(effects
 				(font
 					(size 1 1)
@@ -5141,13 +5144,16 @@
 				)
 			)
 		)
-		(component_classes
-			(class "RF_Parts")
-		)
 		(property ki_fp_filters "FC0402_VIS FC0402_VIS-M FC0402_VIS-L")
 		(path "/4d544db0-d8a1-44c5-a7d5-34c0561f7f13")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5386,6 +5392,12 @@
 		(path "/3ef9e84c-17dc-4314-9fda-c9b21300d6e5")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "4" "5" "6" "7" "8" "9" "10")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5840,22 +5852,16 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 180)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "445cfb99-df6c-4d11-a548-917b195a27e1")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property ki_fp_filters "C_*")
 		(path "/4b15e2bf-58c5-4fdf-ae8a-29a5a2da2b79")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -5996,25 +6002,16 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 180)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "094eb13a-460d-41da-ac7d-5ef47c749662")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(component_classes
-			(class "RF_Parts")
-		)
 		(property ki_fp_filters "C_*")
 		(path "/1b4560d7-1f66-49e7-ab0a-8f5358c32897")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6155,22 +6152,16 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 180)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "7728ef58-db48-4852-86ca-d6bf70b6cf15")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property ki_fp_filters "C_*")
 		(path "/f0459062-eccd-4d54-9c36-627988e11561")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6311,22 +6302,16 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 90)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "c353443c-79f9-48ea-8cab-39b81a1a69e9")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property ki_fp_filters "R_*")
 		(path "/1f6cc9eb-0ae8-4b79-a52b-0de2b2ad7066")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6467,22 +6452,16 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 180)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "d7bf057a-31c1-4bf4-8066-db9cc9cf7868")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property ki_fp_filters "C_*")
 		(path "/013547c9-4252-42ad-a8b5-b803a7890bdf")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -6585,7 +6564,7 @@
 				)
 			)
 		)
-		(property "Value" "MC-CDXXX"
+		(property "Value" "ADC-20-4+"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(uuid "7f6386d7-e449-419d-8ab7-00045ca3ce25")
@@ -6709,12 +6688,28 @@
 				)
 			)
 		)
-		(component_classes
-			(class "RF_Parts")
+		(property "PN" "ADC-20-4+"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "ed39e24e-859f-46f0-bb69-bc19891c9c71")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
 		)
 		(path "/1e748148-5ddd-46ad-9196-925c85cc02d4")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "2" "4" "6")
+			)
+		)
 		(clearance 0.152)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -6871,22 +6866,16 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 90)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "a11a7a1c-9a5a-4960-b3fc-50bb7d19e29a")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property ki_fp_filters "Choke_* *Coil* Inductor_* L_*")
 		(path "/020116ab-14d0-4b3b-a877-7775328e1f64")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7029,22 +7018,16 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "048b722f-9958-4898-a5da-a142ff1b627c")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property ki_fp_filters "R_*")
 		(path "/3e9687e9-e01f-400e-bdd7-0affef8abb42")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7185,22 +7168,16 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "9cb54e4f-eb9b-451b-ac98-32ec2a1e9edd")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property ki_fp_filters "R_*")
 		(path "/6bf98b5b-7644-4a9a-9178-34a8673d6bcd")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7341,22 +7318,16 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 180)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "d515c3f4-bb1d-4352-9963-071d96a1657f")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property ki_fp_filters "R_*")
 		(path "/3491ad2c-2089-4313-9d9b-fb99a939cd21")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7493,22 +7464,16 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 90)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "0bf814fd-9c9a-4ea3-bd1c-ec8b54a949e0")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property ki_fp_filters "R_*")
 		(path "/1d5f779d-ce04-4770-8ce3-c5ff2a8348aa")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7645,22 +7610,16 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "2be20fa1-af59-4a73-9209-5f724fb69d48")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property ki_fp_filters "Choke_* *Coil* Inductor_* L_*")
 		(path "/18e063f3-2685-432e-9203-0cb45d4ee033")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -7901,6 +7860,12 @@
 		(path "/373b642a-7d78-4d88-ac59-0494f5645c68")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "4" "5" "6" "7" "8" "9" "10")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8318,7 +8283,7 @@
 				)
 			)
 		)
-		(property "Value" "FC0402E50R0BST1"
+		(property "Value" "FC0603E50R0BST1"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "8f2d8298-3fc6-4f84-b703-0e182d652c14")
@@ -8351,22 +8316,16 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 270)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "f7bbae93-08e4-4c22-b7f5-e7b548a2b14a")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property ki_fp_filters "FC0402_VIS FC0402_VIS-M FC0402_VIS-L")
 		(path "/f9e1eb6f-11a4-451b-a122-f8daac36bc53")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -8504,11 +8463,30 @@
 				)
 			)
 		)
+		(property "PN" "PSA4-5043+"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "408d6b3b-05a8-4337-beb1-be93dccbc914")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "MMM1362_MNC MMM1362_MNC-M MMM1362_MNC-L")
 		(path "/fd6366ce-2534-4a86-b413-7d5d5939f513")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
-		(attr smd)
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "4" "3")
+			)
+		)
+		(attr smd dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
 			(start -1.1303 0.191458)
@@ -9016,22 +8994,16 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 180)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "8ad4ba9c-af54-4789-b738-3dfd07ef65aa")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property ki_fp_filters "C_*")
 		(path "/21ef3ea1-9046-4de5-8d9d-284fd42bf499")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -9223,6 +9195,12 @@
 		(path "/20a2639a-5936-42ca-bfa7-2ec03a952f75")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1")
+			)
+		)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -9329,6 +9307,12 @@
 		(path "/e5c40f07-a94a-4ac6-be61-6b1014533e2f")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_arc
@@ -9513,6 +9497,12 @@
 		(path "/3294d244-c7ea-4514-b461-f78c9a33e9ba")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1")
+			)
+		)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -9610,22 +9600,16 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 180)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "7dcfa8d5-2af7-4ff9-b552-4b7c288e6534")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property ki_fp_filters "C_*")
 		(path "/fe212143-36b7-4d7a-86d6-11ab2aa26433")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -9763,10 +9747,29 @@
 				)
 			)
 		)
+		(property "PN" "PSA-8A+"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "166fc3ba-50c6-48b7-8e48-e38553f44756")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "CA1389_MNC CA1389_MNC-M CA1389_MNC-L")
 		(path "/7624ab43-182b-4137-8185-44efc5e08c92")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "6" "5" "4")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10352,22 +10355,16 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 90)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "c9175d52-a963-4633-b4c8-e4356bb9cee5")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property ki_fp_filters "R_*")
 		(path "/656800f4-ff6a-413a-93a8-b496b3618be7")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10508,22 +10505,16 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 270)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "5363d9ab-b6d1-4fb9-bb67-b82b23a418c2")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property ki_fp_filters "C_*")
 		(path "/fb860014-7bbe-47e0-af8c-709353fcb8aa")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -10665,6 +10656,12 @@
 		(path "/7b05dfdf-42e4-4bb7-bb5b-ccc565b82397")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "6" "5" "4")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11250,11 +11247,12 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+		(property "PN" "CL10B105KA8NFNC"
 			(at 0 0 180)
-			(layer "F.SilkS")
+			(unlocked yes)
+			(layer "F.Fab")
 			(hide yes)
-			(uuid "186d1272-a30e-4a3d-968c-2dd313221a6b")
+			(uuid "a0850a9c-bb1d-472b-a920-07a1dd7c2898")
 			(effects
 				(font
 					(size 1 1)
@@ -11266,6 +11264,12 @@
 		(path "/c7655645-6677-457e-869c-c77ad76e3c9e")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11457,6 +11461,12 @@
 		(path "/6f11e1e6-4aea-44c4-8856-2df31d13335a")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1")
+			)
+		)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -11558,22 +11568,16 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "aba6bc92-13a2-43b7-90af-134adbfa70a5")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property ki_fp_filters "C_*")
 		(path "/70061144-7dfb-4ac2-859e-3cbe2d27d857")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11714,25 +11718,16 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 180)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "b9dc2f11-9bb1-4ef8-b96e-5ce5abf71427")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
-		(component_classes
-			(class "RF_Parts")
-		)
 		(property ki_fp_filters "C_*")
 		(path "/50a39e9a-94c4-4123-a00e-f03b83507c07")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11873,22 +11868,16 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "7c69f079-6211-4ae7-bc34-50a1a0abbe14")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property ki_fp_filters "R_*")
 		(path "/22d9778f-b50b-4997-8796-e98545dc5fb9")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -11992,7 +11981,7 @@
 				)
 			)
 		)
-		(property "Value" "DAT-15R5-SP+"
+		(property "Value" "DAT-15R5A-SP+"
 			(at 0 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
@@ -12004,7 +11993,7 @@
 				)
 			)
 		)
-		(property "Datasheet" "DAT-15R5-SP+"
+		(property "Datasheet" "DAT-15R5A-SP+"
 			(at 0 0 90)
 			(layer "F.Fab")
 			(hide yes)
@@ -12028,13 +12017,31 @@
 				)
 			)
 		)
-		(component_classes
-			(class "RF_Parts")
+		(property "PN" "DAT-15R5A-SP+"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "aa8e6784-9485-45ab-b2e1-a62a6135846b")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
 		)
 		(property ki_fp_filters "DG983-2_MNC DG983-2_MNC-M DG983-2_MNC-L")
 		(path "/a05696e1-8af5-4826-acfb-5d1ba7e1cf0d")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "4" "5" "6" "7" "8" "9" "10" "21" "20" "19" "18" "17"
+					"16" "15" "14" "13" "12" "11"
+				)
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -13519,22 +13526,16 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "73d13618-fa97-4c5b-a723-1693c3ed4d51")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property ki_fp_filters "R_*")
 		(path "/640ff227-1e69-476e-a214-1c9cb878955e")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -13726,6 +13727,12 @@
 		(path "/4c6ffefc-9961-40fc-ad06-87704c5b21c1")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1")
+			)
+		)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_circle
 			(center 0 0)
@@ -13823,22 +13830,16 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "03cf6ab6-b681-47b9-ae7b-5924b87a0176")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property ki_fp_filters "Choke_* *Coil* Inductor_* L_*")
 		(path "/95264879-6a69-4a86-907b-767d522a1627")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -13977,22 +13978,16 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 90)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "44babbf9-76f8-4991-a114-e8a475bee575")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property ki_fp_filters "R_*")
 		(path "/85d6f21a-1468-40d6-8481-faa334435de7")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -14133,22 +14128,16 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "b7352367-1d25-42ea-9d20-786672300ee0")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property ki_fp_filters "C_*")
 		(path "/288f6724-4df3-4943-aa4c-e6b9339643c9")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -14289,22 +14278,16 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "25cd1ac7-0540-4021-80d4-c77ec64b95f1")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property ki_fp_filters "R_*")
 		(path "/933ba799-1f04-49fa-908b-2a3adf7bf36a")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -14543,6 +14526,12 @@
 		(path "/2a0b3dc5-d925-473a-9637-6bf890a105f9")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "4" "5" "6" "7" "8" "9" "10")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -15002,6 +14991,12 @@
 		(path "/8ab5cff0-9a0b-495a-9eda-a0e1b8cebca4")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_arc
@@ -15132,13 +15127,29 @@
 				)
 			)
 		)
-		(component_classes
-			(class "RF_Parts")
+		(property "PN" "RBP-140+"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "6a22fd52-833a-478c-8d9b-de27892cddb1")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
 		)
 		(property ki_fp_filters "GP731_MNC GP731_MNC-M GP731_MNC-L")
 		(path "/7532217d-b08b-4fe1-bc70-f654be1811bf")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "4" "8" "7" "6" "5")
+			)
+		)
 		(clearance 0.152)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
@@ -15953,38 +15964,39 @@
 		)
 		(embedded_fonts no)
 	)
-	(footprint "VIP_Footprint_Library_RF_Card_PCB:ul_TB1103A"
+	(footprint "Filter:Filter_SAW_Epcos_DCC6C_3x3mm"
 		(layer "F.Cu")
 		(uuid "e7b33e26-6487-4ad2-9e54-f946eaa1f26a")
 		(at 106.19 67.38 -90)
-		(tags "TSS-23ULN+ ")
+		(descr "EPCOS/TDK Electronics/Qualcomm DCC6c SAW filter package based on EPCOS app note 93 (https://www.catagle.com/45-2/PDF_AN93.htm)")
+		(tags "SAW filter 6-pin")
 		(property "Reference" "X1"
-			(at 1.85 -6.48 0)
+			(at 0 -2.4 270)
 			(unlocked yes)
 			(layer "F.SilkS")
 			(uuid "4fe74e76-bb99-4e6b-962f-e5a866fb412d")
 			(effects
 				(font
-					(size 0.45 0.45)
-					(thickness 0.08)
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
-		(property "Value" "B3715"
-			(at -1.68 -2.353099 270)
+		(property "Value" "TB1103A"
+			(at 0 2.5 270)
 			(unlocked yes)
 			(layer "F.Fab")
-			(hide yes)
 			(uuid "7f64db9f-a031-4bbe-830a-b6d2ceffaa57")
 			(effects
 				(font
-					(size 0.45 0.45)
-					(thickness 0.08)
+					(size 1 1)
+					(thickness 0.15)
 				)
 			)
 		)
 		(property "Datasheet" "https://www.mouser.de/datasheet/2/842/epcos16633_1-2300371.pdf"
-			(at 7.18 -2.8267 0)
+			(at 0 0 270)
+			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "572ff711-c5b9-4b84-b943-17d1393077e1")
@@ -15996,7 +16008,8 @@
 			)
 		)
 		(property "Description" "Bandpass Filter, 869MHz, SAW filter 6-pin"
-			(at 7.18 -2.8267 0)
+			(at 0 0 270)
+			(unlocked yes)
 			(layer "F.Fab")
 			(hide yes)
 			(uuid "d6c79e14-5681-40d0-804a-5e309ed2f972")
@@ -16007,204 +16020,189 @@
 				)
 			)
 		)
+		(property "PN" "TB1103A"
+			(at 0 0 270)
+			(unlocked yes)
+			(layer "F.Fab")
+			(hide yes)
+			(uuid "8c4eb5bc-4bd0-4dee-8737-821ce4d7b1ff")
+			(effects
+				(font
+					(size 1 1)
+					(thickness 0.15)
+				)
+			)
+		)
 		(property ki_fp_filters "Filter*SAW*DCC6C*3x3mm*")
 		(path "/a5597ee4-0eaa-4100-a130-635b3c2128ee")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "2" "1" "3" "4" "6" "5")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
-		(fp_circle
-			(center 0.11 0.57)
-			(end 0.110001 0.57)
+		(fp_line
+			(start -2.26 1.76)
+			(end -2.26 0.85)
 			(stroke
-				(width 0.3)
+				(width 0.12)
 				(type solid)
 			)
-			(fill no)
 			(layer "F.SilkS")
-			(uuid "085a0362-05b5-4593-87e9-82343d518095")
+			(uuid "90db44be-bc30-4b1a-a6d6-a1bf2f4d012d")
+		)
+		(fp_line
+			(start -1.35 1.76)
+			(end -2.26 1.76)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "758b12bb-86e4-4472-9e88-90fbe3a59d38")
+		)
+		(fp_line
+			(start 2.26 1.76)
+			(end 1.35 1.76)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "1fbd6506-64c5-4e17-9408-2fa9e703b2e4")
+		)
+		(fp_line
+			(start 2.26 1.76)
+			(end 2.26 0.85)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "7fef824e-163c-4902-b0aa-f96a8e6c208c")
+		)
+		(fp_line
+			(start -1.655 -1.76)
+			(end -0.805 -1.76)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "b05e275c-3118-4297-8c1c-961a5983883d")
+		)
+		(fp_line
+			(start 2.26 -1.76)
+			(end 2.26 -0.85)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "5aaaea13-b603-4d54-8f02-f8dfb690395e")
+		)
+		(fp_line
+			(start 2.26 -1.76)
+			(end 1.35 -1.76)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(layer "F.SilkS")
+			(uuid "35585267-0b8e-4bce-a543-5942f820f68c")
+		)
+		(fp_poly
+			(pts
+				(xy -2.26 -1.7) (xy -2.54 -1.7) (xy -2.26 -1.98) (xy -2.26 -1.7)
+			)
+			(stroke
+				(width 0.12)
+				(type solid)
+			)
+			(fill yes)
+			(layer "F.SilkS")
+			(uuid "e1a7242d-e576-490c-ab78-cb33fbc16318")
 		)
 		(fp_rect
-			(start -5.99 -6.09)
-			(end 2.63 0.31)
+			(start 2.25 1.75)
+			(end -2.25 -1.75)
 			(stroke
-				(width 0.1524)
-				(type default)
+				(width 0.05)
+				(type solid)
 			)
 			(fill no)
 			(layer "F.CrtYd")
 			(uuid "7d6a0a66-a979-42f5-aae9-943715ad8f23")
 		)
-		(fp_rect
-			(start -5.52 -5.12)
-			(end 2.18 -0.730232)
+		(fp_line
+			(start -1.5 1.5)
+			(end -1.5 -0.85)
 			(stroke
 				(width 0.1)
-				(type default)
+				(type solid)
 			)
-			(fill no)
 			(layer "F.Fab")
-			(uuid "75056428-5728-4bc4-900a-77efec3f81cb")
+			(uuid "8181c8f4-eb0f-4b30-bfb9-ed7e48bc537c")
+		)
+		(fp_line
+			(start 1.5 1.5)
+			(end -1.5 1.5)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "ccc770c2-1a70-4e63-8eec-a161a5ddf603")
+		)
+		(fp_line
+			(start -1.5 -0.85)
+			(end -0.85 -1.5)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "4a15347b-9d32-493c-a988-e0dbeecc8871")
+		)
+		(fp_line
+			(start -0.85 -1.5)
+			(end 1.5 -1.5)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "90b3b9da-3823-46ab-830a-595a49e5a1ea")
+		)
+		(fp_line
+			(start 1.5 -1.5)
+			(end 1.5 1.5)
+			(stroke
+				(width 0.1)
+				(type solid)
+			)
+			(layer "F.Fab")
+			(uuid "5d1dd14c-7eb2-449b-82c8-3a9481b81a84")
 		)
 		(fp_text user "${REFERENCE}"
-			(at -1.68 -2.353099 270)
+			(at -0.05 0 270)
 			(unlocked yes)
 			(layer "F.Fab")
 			(uuid "8e976df4-8606-4d85-92e6-86998dc3e571")
 			(effects
 				(font
-					(size 0.45 0.45)
-					(thickness 0.08)
-				)
-			)
-		)
-		(dimension
-			(type aligned)
-			(layer "Cmts.User")
-			(uuid "21eb4e8f-36f6-4684-acc4-f69f385c89ac")
-			(pts
-				(xy 107.4 66.58) (xy 107.4 67.38)
-			)
-			(height -0.59)
-			(format
-				(prefix "")
-				(suffix "")
-				(units 3)
-				(units_format 1)
-				(precision 4)
-			)
-			(style
-				(thickness 0.1)
-				(arrow_length 0.05)
-				(text_position_mode 2)
-				(arrow_direction outward)
-				(extension_height 0.58642)
-				(extension_offset 0.5)
-				(keep_text_aligned yes)
-			)
-			(gr_text "0.8000 mm"
-				(at 108.54 66.98 90)
-				(layer "Cmts.User")
-				(uuid "21eb4e8f-36f6-4684-acc4-f69f385c89ac")
-				(effects
-					(font
-						(size 0.5 0.5)
-						(thickness 0.05)
-					)
-				)
-			)
-		)
-		(dimension
-			(type aligned)
-			(layer "Cmts.User")
-			(uuid "430dad90-bf99-4f6b-b178-4842274a9417")
-			(pts
-				(xy 111.57 66.11) (xy 111.57 66.58)
-			)
-			(height -0.55)
-			(format
-				(prefix "")
-				(suffix "")
-				(units 3)
-				(units_format 1)
-				(precision 4)
-			)
-			(style
-				(thickness 0.1)
-				(arrow_length 0.05)
-				(text_position_mode 0)
-				(arrow_direction outward)
-				(extension_height 0.58642)
-				(extension_offset 0.5)
-				(keep_text_aligned yes)
-			)
-			(gr_text "0.4700 mm"
-				(at 111.57 66.345 90)
-				(layer "Cmts.User")
-				(uuid "430dad90-bf99-4f6b-b178-4842274a9417")
-				(effects
-					(font
-						(size 0.5 0.5)
-						(thickness 0.05)
-					)
-				)
-			)
-		)
-		(dimension
-			(type aligned)
-			(layer "Cmts.User")
-			(uuid "8eba5180-2463-48ec-bb60-9775e6ecc6a9")
-			(pts
-				(xy 110.76 61.81) (xy 110.76 69.61)
-			)
-			(height -2.7)
-			(format
-				(prefix "")
-				(suffix "")
-				(units 3)
-				(units_format 1)
-				(precision 4)
-			)
-			(style
-				(thickness 0.1)
-				(arrow_length 1.27)
-				(text_position_mode 0)
-				(arrow_direction outward)
-				(extension_height 0.58642)
-				(extension_offset 0.5)
-				(keep_text_aligned yes)
-			)
-			(gr_text "7.8000 mm"
-				(at 112.91 65.71 90)
-				(layer "Cmts.User")
-				(uuid "8eba5180-2463-48ec-bb60-9775e6ecc6a9")
-				(effects
-					(font
-						(size 0.5 0.5)
-						(thickness 0.05)
-					)
-				)
-			)
-		)
-		(dimension
-			(type aligned)
-			(layer "Cmts.User")
-			(uuid "d163e127-1984-45b9-ad2e-0b58b949f10f")
-			(pts
-				(xy 106.19 64.04) (xy 111.99 64.04)
-			)
-			(height -3.56)
-			(format
-				(prefix "")
-				(suffix "")
-				(units 3)
-				(units_format 1)
-				(precision 4)
-			)
-			(style
-				(thickness 0.1)
-				(arrow_length 1.27)
-				(text_position_mode 0)
-				(arrow_direction outward)
-				(extension_height 0.58642)
-				(extension_offset 0.5)
-				(keep_text_aligned yes)
-			)
-			(gr_text "5.8000 mm"
-				(at 109.09 59.93 0)
-				(layer "Cmts.User")
-				(uuid "d163e127-1984-45b9-ad2e-0b58b949f10f")
-				(effects
-					(font
-						(size 0.5 0.5)
-						(thickness 0.05)
-					)
+					(size 0.7 0.7)
+					(thickness 0.11)
 				)
 			)
 		)
 		(pad "1" smd rect
-			(at -0.4 -0.7 270)
-			(size 0.8 1.4)
+			(at -1 -1.2 270)
+			(size 2 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
 			(pinfunction "GND_1")
@@ -16212,8 +16210,8 @@
 			(uuid "d62002e1-35e7-4b0a-a1a1-bb496d3eb7de")
 		)
 		(pad "2" smd rect
-			(at -1.67 -0.7 270)
-			(size 0.8 1.4)
+			(at -1.45 0 270)
+			(size 1.1 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(X1-IN)")
 			(pinfunction "IN_2")
@@ -16221,8 +16219,8 @@
 			(uuid "dcfc8cb8-8c2d-4fac-b29d-b44e9c4d45a3")
 		)
 		(pad "3" smd rect
-			(at -2.94 -0.7 270)
-			(size 0.8 1.4)
+			(at -1.45 1.2 270)
+			(size 1.1 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
 			(pinfunction "GND_3")
@@ -16230,8 +16228,8 @@
 			(uuid "7fcc7603-1549-4dac-a69b-09686f4ea4ee")
 		)
 		(pad "4" smd rect
-			(at -4.87 -1.63 180)
-			(size 0.8 1.4)
+			(at 1.45 1.2 270)
+			(size 1.1 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
 			(pinfunction "GND_4")
@@ -16239,8 +16237,8 @@
 			(uuid "164607f9-b906-4c54-8ebe-3104745b89cc")
 		)
 		(pad "5" smd rect
-			(at -4.87 -4.17 180)
-			(size 0.8 1.4)
+			(at 1.45 0 270)
+			(size 1.1 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "Net-(X1-OUT)")
 			(pinfunction "OUT_5")
@@ -16248,39 +16246,26 @@
 			(uuid "9706badf-44e3-4e82-881c-9743d54ed623")
 		)
 		(pad "6" smd rect
-			(at -2.94 -5.1 270)
-			(size 0.8 1.4)
+			(at 1.45 -1.2 270)
+			(size 1.1 0.6)
 			(layers "F.Cu" "F.Mask" "F.Paste")
 			(net "GND")
 			(pinfunction "GND_6")
 			(pintype "passive")
 			(uuid "5e0add5d-a531-4601-9bbd-730df24e62ea")
 		)
-		(pad "7" smd rect
-			(at -1.67 -5.1 270)
-			(size 0.8 1.4)
-			(layers "F.Cu" "F.Mask" "F.Paste")
-			(uuid "cd351682-25df-4cae-9342-051d1bafb155")
-		)
-		(pad "8" smd rect
-			(at -0.4 -5.1 270)
-			(size 0.8 1.4)
-			(layers "F.Cu" "F.Mask" "F.Paste")
-			(uuid "22cb44dd-6572-418d-b287-9e697c180bbc")
-		)
-		(pad "9" smd rect
-			(at 1.53 -4.17)
-			(size 0.8 1.4)
-			(layers "F.Cu" "F.Mask" "F.Paste")
-			(uuid "d3b358c0-46e2-4b9e-92ff-ff53042091c6")
-		)
-		(pad "10" smd rect
-			(at 1.53 -1.63)
-			(size 0.8 1.4)
-			(layers "F.Cu" "F.Mask" "F.Paste")
-			(uuid "ef50cafe-0d95-4c1a-8105-79df2bdee0f9")
-		)
 		(embedded_fonts no)
+		(model "${KICAD10_3DMODEL_DIR}/Filter.3dshapes/Filter_SAW_Epcos_DCC6C_3x3mm.step"
+			(offset
+				(xyz 0 0 0)
+			)
+			(scale
+				(xyz 1 1 1)
+			)
+			(rotate
+				(xyz 0 0 0)
+			)
+		)
 	)
 	(footprint "VIP_Footprint_Library_RF_Card_PCB:Through_Hole_Thermistors"
 		(layer "F.Cu")
@@ -16341,6 +16326,12 @@
 		(path "/f115d73f-b76a-4c3b-b737-00f8e67ea9e3")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_arc
@@ -16474,22 +16465,16 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 180)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "85425173-9665-4485-b18d-f93c5387b119")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property ki_fp_filters "C_*")
 		(path "/9df2cd52-e4f7-40fb-82a7-5c4007a5aba9")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -16626,11 +16611,12 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+		(property "PN" "C0603C104K5RACAUTO"
 			(at 0 0 180)
-			(layer "F.SilkS")
+			(unlocked yes)
+			(layer "F.Fab")
 			(hide yes)
-			(uuid "8695796c-0e54-405f-b673-3a33f8654397")
+			(uuid "d3849960-2933-410b-89de-7e284dcde518")
 			(effects
 				(font
 					(size 1 1)
@@ -16642,6 +16628,12 @@
 		(path "/d8162ae8-5fbd-4f53-8619-99dadabc9ecc")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -16745,7 +16737,7 @@
 				)
 			)
 		)
-		(property "Value" "FC0402E50R0BST1"
+		(property "Value" "50"
 			(at 0 1.43 90)
 			(layer "F.Fab")
 			(uuid "c013c4ad-bbf8-4ca5-864f-6c0b41a47aac")
@@ -16778,11 +16770,12 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
+		(property "PN" "FC0603E50R0BST1"
 			(at 0 0 270)
-			(layer "F.SilkS")
+			(unlocked yes)
+			(layer "F.Fab")
 			(hide yes)
-			(uuid "8f0ca8b7-b91f-45d7-801f-cfd24a5b2525")
+			(uuid "fdfe0333-595e-4879-a598-4f1f6ec6449d")
 			(effects
 				(font
 					(size 1 1)
@@ -16794,6 +16787,12 @@
 		(path "/0b683a4d-9f5b-4043-8a4d-21365bc80b69")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -16939,6 +16938,12 @@
 		(path "/86baa59a-0e38-4292-ad07-152483a9463e")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_arc
@@ -17072,22 +17077,16 @@
 				)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 270)
-			(layer "F.SilkS")
-			(hide yes)
-			(uuid "70143510-df09-4deb-8323-e5f1a867f65c")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-			)
-		)
 		(property ki_fp_filters "C_*")
 		(path "/fa7361be-bad3-4651-b264-b1211642b336")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -17233,6 +17232,12 @@
 		(path "/00e946fb-0afb-4204-bd6f-a7d2665b3019")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr through_hole)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_arc
@@ -17370,11 +17375,12 @@
 				(justify mirror)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 180)
-			(layer "B.SilkS")
+		(property "PN" "CL10B105KA8NFNC"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
 			(hide yes)
-			(uuid "590ff31e-e238-4ea5-af09-f23a53bffa41")
+			(uuid "0fa2c4c8-8185-47cc-a26d-9b09a5d92f4c")
 			(effects
 				(font
 					(size 1 1)
@@ -17387,6 +17393,12 @@
 		(path "/cf9153c2-9bb7-42ec-9ee0-3c22a47efad4")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -17532,11 +17544,12 @@
 				(justify mirror)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 180)
-			(layer "B.SilkS")
+		(property "PN" "CL10B105KA8NFNC"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
 			(hide yes)
-			(uuid "bda45aaa-bff7-4790-a7e8-91dced8169ba")
+			(uuid "0769e765-beef-41ce-9f8b-6492bb2fa922")
 			(effects
 				(font
 					(size 1 1)
@@ -17549,6 +17562,12 @@
 		(path "/46fab16f-3160-44c5-ba7e-2eb917e97403")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -19668,11 +19687,12 @@
 				(justify mirror)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "B.SilkS")
+		(property "PN" "GRM1885C1H331JA01D"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
 			(hide yes)
-			(uuid "b7d17051-4d08-4291-a2e2-245ea588397e")
+			(uuid "ff66c8ad-495c-4d0f-969e-235b802b41c5")
 			(effects
 				(font
 					(size 1 1)
@@ -19685,6 +19705,12 @@
 		(path "/bb9a0ebb-b444-415b-8334-be99bf94b160")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -19830,23 +19856,16 @@
 				(justify mirror)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 90)
-			(layer "B.SilkS")
-			(hide yes)
-			(uuid "77829846-f643-436d-bfde-e920cabca060")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
 		(property ki_fp_filters "R_*")
 		(path "/c1b7f736-bc23-4b28-be95-d5c4c790b3ca")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -19992,11 +20011,12 @@
 				(justify mirror)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "B.SilkS")
+		(property "PN" "CL10A106KP8NNNC"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
 			(hide yes)
-			(uuid "68fde965-e712-417f-8e4d-d4189e054217")
+			(uuid "87135414-4fec-42ca-86b5-160fd14ec2be")
 			(effects
 				(font
 					(size 1 1)
@@ -20009,6 +20029,12 @@
 		(path "/65574a9f-aced-4524-a41a-144d084efc46")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -20154,11 +20180,12 @@
 				(justify mirror)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "B.SilkS")
+		(property "PN" "RC0603FR-071RL"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
 			(hide yes)
-			(uuid "11aa9e99-57c9-4af0-8137-d076f0fbaa1a")
+			(uuid "cc288b02-418a-4235-858f-cb6bc2c6dabf")
 			(effects
 				(font
 					(size 1 1)
@@ -20171,6 +20198,12 @@
 		(path "/cca33dc9-fe61-4c4b-b077-6ed8ea7cdaf0")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -20317,6 +20350,12 @@
 		(path "/9295ff4d-fe99-4727-8a9a-b4f94416bf5e")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "4" "5" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -21252,11 +21291,12 @@
 				(justify mirror)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 270)
-			(layer "B.SilkS")
+		(property "PN" "RC0603FR-0710KL"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
 			(hide yes)
-			(uuid "82f4539b-3f1d-4e9f-87c4-e1d61debb8cc")
+			(uuid "f5740101-b118-4da5-9306-f274e8a70e1a")
 			(effects
 				(font
 					(size 1 1)
@@ -21269,6 +21309,12 @@
 		(path "/b559e785-59b9-4f49-86c9-05ab604ab019")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -21415,6 +21461,12 @@
 		(path "/bb7bc508-d67c-46b0-b283-0d2c34444369")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "4" "5" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -22350,11 +22402,12 @@
 				(justify mirror)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 180)
-			(layer "B.SilkS")
+		(property "PN" "CL10A106KP8NNNC"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
 			(hide yes)
-			(uuid "6f042e9e-fbf3-48ca-a847-774fdfadf7fa")
+			(uuid "5c31c955-1487-4b2c-89de-e40d9c5c15a5")
 			(effects
 				(font
 					(size 1 1)
@@ -22367,6 +22420,12 @@
 		(path "/0842c1f4-6ffa-482a-95d8-90376e4bdb27")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -22512,23 +22571,16 @@
 				(justify mirror)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 270)
-			(layer "B.SilkS")
-			(hide yes)
-			(uuid "42312d48-3794-40db-a51a-6a7e2bb271c1")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
 		(property ki_fp_filters "R_*")
 		(path "/5c320a48-9fcf-4393-9756-374b9fedcd2a")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -22674,11 +22726,12 @@
 				(justify mirror)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 180)
-			(layer "B.SilkS")
+		(property "PN" "CL10B105KA8NFNC"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
 			(hide yes)
-			(uuid "4d582b6c-0686-471a-8285-43698c929e18")
+			(uuid "fec0935a-7430-4f2f-9912-62663cb09264")
 			(effects
 				(font
 					(size 1 1)
@@ -22691,6 +22744,12 @@
 		(path "/0c6c1f88-6a60-451c-b7df-eb8077ab1257")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -22837,6 +22896,14 @@
 		(path "/18386941-ef55-4cd8-9026-108889493fc3")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "4" "5" "6" "7" "8" "16" "15" "14" "13" "12" "11" "10"
+					"9"
+				)
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -23846,7 +23913,13 @@
 		(path "/e8a97d34-762c-4be0-9987-2779f17560f0")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
-		(attr smd)
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "4" "5" "6" "7" "8" "9")
+			)
+		)
+		(attr smd dnp)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_rect
 			(start -6.75 -14)
@@ -24046,11 +24119,12 @@
 				(justify mirror)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 180)
-			(layer "B.SilkS")
+		(property "PN" "CL10A106KP8NNNC"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
 			(hide yes)
-			(uuid "f502fe4d-ff55-452a-ab74-7ff8c1ceb243")
+			(uuid "c66fb137-9ae9-43a3-be85-02ce6fdeba97")
 			(effects
 				(font
 					(size 1 1)
@@ -24063,6 +24137,12 @@
 		(path "/f00212dd-152f-4431-9211-6375a83b18f8")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -24968,11 +25048,12 @@
 				(justify mirror)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 270)
-			(layer "B.SilkS")
+		(property "PN" "RC0603FR-07100KL"
+			(at 0 0 90)
+			(unlocked yes)
+			(layer "B.Fab")
 			(hide yes)
-			(uuid "80f3dbcd-ca69-4d8b-b629-8fa0c04401af")
+			(uuid "66d5298d-f4fc-4d77-b6ee-13f65cd5c6e5")
 			(effects
 				(font
 					(size 1 1)
@@ -24985,6 +25066,12 @@
 		(path "/3aac39c8-b40a-49a3-9d1b-ac84a114db0a")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -25130,11 +25217,12 @@
 				(justify mirror)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 180)
-			(layer "B.SilkS")
+		(property "PN" "CL10B105KA8NFNC"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
 			(hide yes)
-			(uuid "a5fdd73e-29a8-4c59-a8b6-ea51a9d3ba49")
+			(uuid "0a512c65-457c-4171-97c8-a1069796687a")
 			(effects
 				(font
 					(size 1 1)
@@ -25147,6 +25235,12 @@
 		(path "/e0ddf71c-785d-4d78-a285-3e4a395c254c")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -25292,11 +25386,12 @@
 				(justify mirror)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "B.SilkS")
+		(property "PN" "CL10B105KA8NFNC"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
 			(hide yes)
-			(uuid "6b98f176-8355-4a59-b56d-16e765aa00c8")
+			(uuid "3b7b4e51-5cf6-4075-8de4-b6a952681487")
 			(effects
 				(font
 					(size 1 1)
@@ -25309,6 +25404,12 @@
 		(path "/daa470c3-e424-4574-ad5d-9ea31d27990e")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -25454,11 +25555,12 @@
 				(justify mirror)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 0)
-			(layer "B.SilkS")
+		(property "PN" "LQM18DN100M70L"
+			(at 0 0 180)
+			(unlocked yes)
+			(layer "B.Fab")
 			(hide yes)
-			(uuid "15b698f0-cae9-4cd9-b9de-14a5d5e67052")
+			(uuid "f996e14b-f4c7-432f-a1d6-bcf0d4a240ed")
 			(effects
 				(font
 					(size 1 1)
@@ -25471,6 +25573,12 @@
 		(path "/c78a131e-832e-4985-9b0b-cf8b5deee0d1")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -25619,6 +25727,12 @@
 		(path "/53198924-80ee-4ab1-90ec-c5e7486bf6d8")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "4" "6" "5" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -26694,23 +26808,16 @@
 				(justify mirror)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 270)
-			(layer "B.SilkS")
-			(hide yes)
-			(uuid "2361ed85-5c64-46ac-8849-2778856aa849")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
 		(property ki_fp_filters "C_*")
 		(path "/69e1030d-66cb-4fea-9209-f8e8988dcc33")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -26856,11 +26963,12 @@
 				(justify mirror)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 180)
-			(layer "B.SilkS")
+		(property "PN" "CL10B105KA8NFNC"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
 			(hide yes)
-			(uuid "4a8a1e2f-d0fe-4a34-91d1-8eb859ad1c52")
+			(uuid "b882face-a4dc-4e70-95c1-8c2e3bff722f")
 			(effects
 				(font
 					(size 1 1)
@@ -26873,6 +26981,12 @@
 		(path "/9a6f1ea8-e81f-4462-ae5e-399262f95e3d")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -27014,11 +27128,12 @@
 				(justify mirror)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 180)
-			(layer "B.SilkS")
+		(property "PN" "CL10B105KA8NFNC"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
 			(hide yes)
-			(uuid "99619fee-f9f7-4e93-a988-57cf7d899667")
+			(uuid "d7a37f14-91f1-44df-8279-b4aa30be948d")
 			(effects
 				(font
 					(size 1 1)
@@ -27031,6 +27146,12 @@
 		(path "/a2c523d4-5dbb-4bb4-8d12-50f5062c5f4d")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -28668,23 +28789,16 @@
 				(justify mirror)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 270)
-			(layer "B.SilkS")
-			(hide yes)
-			(uuid "65d9f7cd-808a-482a-9bb7-961a1ba1fa6b")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
 		(property ki_fp_filters "C_*")
 		(path "/2797bc6e-b469-4a83-9950-f5675e04b304")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -28830,11 +28944,12 @@
 				(justify mirror)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 180)
-			(layer "B.SilkS")
+		(property "PN" "LMK107BBJ226MA-T"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
 			(hide yes)
-			(uuid "001601d9-c967-4e41-8641-b3c537687725")
+			(uuid "74ec16d0-0464-40ea-b738-04fa6193fdaa")
 			(effects
 				(font
 					(size 1 1)
@@ -28847,6 +28962,12 @@
 		(path "/c1127607-69cf-4e07-a381-359a6b397f13")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -28993,6 +29114,12 @@
 		(path "/132d2802-1d09-4c63-a5fb-15bc1a248b24")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2" "3" "6" "5" "4")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -29590,23 +29717,16 @@
 				(justify mirror)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 90)
-			(layer "B.SilkS")
-			(hide yes)
-			(uuid "60215982-9743-44b1-933b-753321e43d68")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
 		(property ki_fp_filters "C_*")
 		(path "/f820a0b5-4509-4c5e-a493-84ba6716af0d")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -29752,11 +29872,12 @@
 				(justify mirror)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 180)
-			(layer "B.SilkS")
+		(property "PN" "CL10B105KA8NFNC"
+			(at 0 0 0)
+			(unlocked yes)
+			(layer "B.Fab")
 			(hide yes)
-			(uuid "06b14459-8412-4b47-8a10-8326d7e75ff4")
+			(uuid "11bcf678-0216-4927-aae0-4ce9fbb03238")
 			(effects
 				(font
 					(size 1 1)
@@ -29769,6 +29890,12 @@
 		(path "/590ad607-b968-4507-b87f-6415f6383841")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -29915,6 +30042,12 @@
 		(path "/93088d6b-94e1-452e-aae0-1a1bcca893bb")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "3" "4" "5" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
@@ -30850,23 +30983,16 @@
 				(justify mirror)
 			)
 		)
-		(property "KiLib_Generator" "SMD_2terminal_chip_molded"
-			(at 0 0 90)
-			(layer "B.SilkS")
-			(hide yes)
-			(uuid "444d277d-fb56-431b-b230-84a981c96c38")
-			(effects
-				(font
-					(size 1 1)
-					(thickness 0.15)
-				)
-				(justify mirror)
-			)
-		)
 		(property ki_fp_filters "R_*")
 		(path "/67ce0316-5975-4587-a1de-b61449f91148")
 		(sheetname "/")
 		(sheetfile "PQ_PL2.kicad_sch")
+		(units
+			(unit
+				(name "A")
+				(pins "1" "2")
+			)
+		)
 		(attr smd)
 		(duplicate_pad_numbers_are_jumpers no)
 		(fp_line
